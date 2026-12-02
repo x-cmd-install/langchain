@@ -2,109 +2,109 @@ about:
   description: "The agent engineering platform."
   license: MIT
   homepage: https://docs.langchain.com/langchain/
-  head: 0c2136f
+  head: 98b4d11
   archived: false
   latestVersion: "langchain-core==1.8.5"
   latestRelease: "langchain-core==1.8.5"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T18:21:31Z
+  collectedAt: 2026-12-02T23:49:38Z
 timeline:
   created: 2022-10-17
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 2026-11-25
   lastRelease: 2026-11-25
   lastPrerelease: 
 popularity:
-  star: 150242
-  watcher: 936
-  fork: 25217
+  star: 150315
+  watcher: 935
+  fork: 25222
   release: 1455
   contributor: 4005
-  pullRequest: 25534
-  issue: 10728
+  pullRequest: 25535
+  issue: 10738
 language:
-  Python: 15018689
+  Python: 15081291
   Makefile: 65894
   Shell: 20648
   XSLT: 7380
   HTML: 1900
   Dockerfile: 1060
   JavaScript: 157
-totalBytes: 15115728
+totalBytes: 15178330
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 53
-    mergedPR: 183
-    openPR: 53
-    closedIssue: 66
-    openIssue: 83
-    commit: 257
+    mergedPR: 182
+    openPR: 48
+    closedIssue: 64
+    openIssue: 90
+    commit: 273
   last60d:
-    since: 2026-10-02
-    release: 78
-    mergedPR: 388
-    openPR: 66
-    closedIssue: 163
-    openIssue: 171
-    commit: 491
+    since: 2026-10-03
+    release: 77
+    mergedPR: 397
+    openPR: 61
+    closedIssue: 162
+    openIssue: 173
+    commit: 507
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 100
-    mergedPR: 583
-    openPR: 89
-    closedIssue: 329
-    openIssue: 285
-    commit: 767
+    mergedPR: 589
+    openPR: 85
+    closedIssue: 323
+    openIssue: 289
+    commit: 783
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 100
-    mergedPR: 1175
-    openPR: 127
-    closedIssue: 704
-    openIssue: 406
-    commit: 1547
+    mergedPR: 1178
+    openPR: 123
+    closedIssue: 705
+    openIssue: 412
+    commit: 1563
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 100
-    mergedPR: 2451
-    openPR: 160
-    closedIssue: 1277
-    openIssue: 583
-    commit: 2938
+    mergedPR: 2456
+    openPR: 156
+    closedIssue: 1279
+    openIssue: 589
+    commit: 2954
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 100
-    mergedPR: 5232
-    openPR: 163
-    closedIssue: 2147
-    openIssue: 642
-    commit: 5153
+    mergedPR: 5240
+    openPR: 159
+    closedIssue: 2145
+    openIssue: 649
+    commit: 5154
 total:
   release: 1455
-  mergedPR: 17941
-  openPR: 163
-  closedIssue: 10085
-  openIssue: 643
-  commit: 17304
+  mergedPR: 17951
+  openPR: 159
+  closedIssue: 10088
+  openIssue: 650
+  commit: 17314
 ---
 path: /home/runner/.x-repo/github.com/langchain-ai/langchain
-collectedAt: 2026-12-01T18:22:28Z
+collectedAt: 2026-12-02T23:50:18Z
 loc:
   Python:
-    code: 363951
-    comments: 13640
-    blanks: 56328
-    files: 2665
+    code: 366238
+    comments: 13637
+    blanks: 56465
+    files: 2669
   Json:
     code: 5484
     comments: 0
     blanks: 0
     files: 42
   Toml:
-    code: 3083
+    code: 3081
     comments: 55
-    blanks: 441
+    blanks: 440
     files: 30
   Makefile:
     code: 1166
@@ -158,8 +158,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 19564
-    blanks: 9453
+    comments: 19672
+    blanks: 9493
     files: 97
   Text:
     code: 0
@@ -167,10 +167,10 @@ loc:
     blanks: 20
     files: 18
 total:
-  code: 387365
-  comments: 35381
-  blanks: 68710
-  files: 2920
+  code: 389568
+  comments: 35469
+  blanks: 68860
+  files: 2924
 ---
 date: "2026-11-16"
 repo:
@@ -317,4 +317,4 @@ checks:
     reason: 'internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `cursor` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
     details: null
 ---
-{"id":458690245,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOIPDwls4bVw7F","tag_name":"langchain-core==1.8.5","target_commitish":"a2d98c255a705e577019bd7b747c5073747e25b5","name":"langchain-core==1.8.5","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-25T21:42:31Z","updated_at":"2026-11-25T21:52:41Z","published_at":"2026-11-25T21:52:39Z","assets":[{"id":793283939,"node_id":"RA_kwDOIPDwls4vSI1j","name":"langchain_core-1.8.5-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"raw","state":"uploaded","size":591373,"digest":"sha256:4eb6ee72e5ef130ab0aef0d7dc3ea0f1ab8f974339c271c4c8a8b92f148fcfac","download_count":67,"created_at":"2026-11-25T21:52:41Z","updated_at":"2026-11-25T21:52:41Z"},{"id":793283875,"node_id":"RA_kwDOIPDwls4vSI0j","name":"langchain_core-1.8.5.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"raw","state":"uploaded","size":1026333,"digest":"sha256:f0391367c1058ccec34dc248238415d8fccfa42db1727b937357888ff1da75cb","download_count":34,"created_at":"2026-11-25T21:52:40Z","updated_at":"2026-11-25T21:52:41Z"}],"body":"Changes since langchain-core==1.8.4\n\nrelease(core): 1.8.5 (#42103)\nfix(core): reuse provider message id on later stream chunks (#42050)\ndocs(core): clarify v3 runtime warning behavior (#42040)\ndocs(core): clarify supported streaming event APIs (#42038)\nrelease(standard-tests): 1.2.0 (#41996)\nrelease(text-splitters): 1.2.0 (#41998)\nchore(deps): bump mistune from 3.3.3 to 3.3.4 in /libs/core (#41968)"}
+{"id":458690245,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOIPDwls4bVw7F","tag_name":"langchain-core==1.8.5","target_commitish":"a2d98c255a705e577019bd7b747c5073747e25b5","name":"langchain-core==1.8.5","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-25T21:42:31Z","updated_at":"2026-11-25T21:52:41Z","published_at":"2026-11-25T21:52:39Z","assets":[{"id":793283939,"node_id":"RA_kwDOIPDwls4vSI1j","name":"langchain_core-1.8.5-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"raw","state":"uploaded","size":591373,"digest":"sha256:4eb6ee72e5ef130ab0aef0d7dc3ea0f1ab8f974339c271c4c8a8b92f148fcfac","download_count":75,"created_at":"2026-11-25T21:52:41Z","updated_at":"2026-11-25T21:52:41Z"},{"id":793283875,"node_id":"RA_kwDOIPDwls4vSI0j","name":"langchain_core-1.8.5.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"raw","state":"uploaded","size":1026333,"digest":"sha256:f0391367c1058ccec34dc248238415d8fccfa42db1727b937357888ff1da75cb","download_count":43,"created_at":"2026-11-25T21:52:40Z","updated_at":"2026-11-25T21:52:41Z"}],"body":"Changes since langchain-core==1.8.4\n\nrelease(core): 1.8.5 (#42103)\nfix(core): reuse provider message id on later stream chunks (#42050)\ndocs(core): clarify v3 runtime warning behavior (#42040)\ndocs(core): clarify supported streaming event APIs (#42038)\nrelease(standard-tests): 1.2.0 (#41996)\nrelease(text-splitters): 1.2.0 (#41998)\nchore(deps): bump mistune from 3.3.3 to 3.3.4 in /libs/core (#41968)"}
