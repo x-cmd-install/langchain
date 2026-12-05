@@ -14,14 +14,14 @@ x install langchain
 
 ## 代码洞察
 
-合计: **378,386** 行代码（覆盖前 5 种语言、共 **2777** 个文件）。
+合计: **379,308** 行代码（覆盖前 5 种语言、共 **2780** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 367,252 | 13,640 | 56,601 | 2670 |
+| Python | 368,192 | 13,636 | 56,774 | 2673 |
 | Json | 5,484 | 0 | 0 | 42 |
-| Toml | 3,081 | 55 | 440 | 30 |
-| Makefile | 1,166 | 235 | 391 | 24 |
+| Toml | 3,065 | 49 | 437 | 30 |
+| Makefile | 1,164 | 235 | 391 | 24 |
 | Yaml | 768 | 0 | 2 | 11 |
 
 ## OpenSSF Scorecard 评分
@@ -42,35 +42,35 @@ x install langchain
 
 ## 发布
 
-- **最新版本**: `langchain-anthropic==1.8.0` (2026-12-03)
-- **最近提交**: 2026-12-03
+- **最新版本**: `langchain==1.5.3.dev1` (2026-12-04)
+- **最近提交**: 2026-12-04
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 150,364 · **Fork**: 25,229 · **开放 issue**: 10,741 · **贡献者**: 4,006
+- **Star**: 150,404 · **Fork**: 25,237 · **开放 issue**: 10,754 · **贡献者**: 4,007
 
 ## 累计统计
 
-- **发布数**: 1458 · **已合并 PR**: 17963 · **开放 PR**: 162 · **已关闭 issue**: 10091 · **开放 issue**: 650 · **提交数**: 17326
+- **发布数**: 1462 · **已合并 PR**: 17977 · **开放 PR**: 156 · **已关闭 issue**: 10102 · **开放 issue**: 652 · **提交数**: 17340
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 52 | 172 | 47 | 65 | 81 | 287 |
-| last60d | 2026-10-05 | 80 | 399 | 63 | 163 | 172 | 521 |
-| 90d | 2026-09-05 | 100 | 592 | 87 | 313 | 285 | 797 |
-| last180d | 2026-06-07 | 100 | 1188 | 126 | 706 | 410 | 1577 |
-| 360d | 2025-12-09 | 100 | 2451 | 158 | 1273 | 588 | 2968 |
-| last720d | 2024-12-14 | 100 | 5234 | 162 | 2147 | 649 | 5135 |
+| 30d | 2026-11-05 | 50 | 179 | 43 | 72 | 79 | 319 |
+| last60d | 2026-10-06 | 84 | 381 | 60 | 173 | 171 | 553 |
+| 90d | 2026-09-06 | 100 | 601 | 84 | 318 | 285 | 829 |
+| last180d | 2026-06-08 | 100 | 1198 | 121 | 714 | 411 | 1609 |
+| 360d | 2025-12-10 | 100 | 2456 | 151 | 1281 | 590 | 3000 |
+| last720d | 2024-12-15 | 100 | 5245 | 156 | 2157 | 651 | 5139 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [langchain_core-1.9.0-py3-none-any.whl](https://github.com/langchain-ai/langchain/releases/download/langchain-core==1.9.0/langchain_core-1.9.0-py3-none-any.whl) | 580.1 KiB | `other` |
-| [langchain_core-1.9.0.tar.gz](https://github.com/langchain-ai/langchain/releases/download/langchain-core==1.9.0/langchain_core-1.9.0.tar.gz) | 1007.3 KiB | `native/unknown` |
+| [langchain_core-1.9.1-py3-none-any.whl](https://github.com/langchain-ai/langchain/releases/download/langchain-core==1.9.1/langchain_core-1.9.1-py3-none-any.whl) | 581.2 KiB | `other` |
+| [langchain_core-1.9.1.tar.gz](https://github.com/langchain-ai/langchain/releases/download/langchain-core==1.9.1/langchain_core-1.9.1.tar.gz) | 1009.9 KiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -81,4 +81,4 @@ langchain 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T02:40:15Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T08:20:28Z._

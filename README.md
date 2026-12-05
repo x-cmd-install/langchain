@@ -14,14 +14,14 @@ x install langchain
 
 ## Code insight
 
-Total: **378,386** lines of code across **2777** files in the top 5 languages.
+Total: **379,308** lines of code across **2780** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 367,252 | 13,640 | 56,601 | 2670 |
+| Python | 368,192 | 13,636 | 56,774 | 2673 |
 | Json | 5,484 | 0 | 0 | 42 |
-| Toml | 3,081 | 55 | 440 | 30 |
-| Makefile | 1,166 | 235 | 391 | 24 |
+| Toml | 3,065 | 49 | 437 | 30 |
+| Makefile | 1,164 | 235 | 391 | 24 |
 | Yaml | 768 | 0 | 2 | 11 |
 
 ## OpenSSF Scorecard
@@ -42,35 +42,35 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `langchain-anthropic==1.8.0` (2026-12-03)
-- **Last commit**: 2026-12-03
+- **Latest**: `langchain==1.5.3.dev1` (2026-12-04)
+- **Last commit**: 2026-12-04
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 150,364 · **Forks**: 25,229 · **Open issues**: 10,741 · **Contributors**: 4,006
+- **Stars**: 150,404 · **Forks**: 25,237 · **Open issues**: 10,754 · **Contributors**: 4,007
 
 ## Totals (cumulative)
 
-- **Releases**: 1458 · **Merged PRs**: 17963 · **Open PRs**: 162 · **Closed issues**: 10091 · **Open issues**: 650 · **Commits**: 17326
+- **Releases**: 1462 · **Merged PRs**: 17977 · **Open PRs**: 156 · **Closed issues**: 10102 · **Open issues**: 652 · **Commits**: 17340
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 52 | 172 | 47 | 65 | 81 | 287 |
-| last60d | 2026-10-05 | 80 | 399 | 63 | 163 | 172 | 521 |
-| 90d | 2026-09-05 | 100 | 592 | 87 | 313 | 285 | 797 |
-| last180d | 2026-06-07 | 100 | 1188 | 126 | 706 | 410 | 1577 |
-| 360d | 2025-12-09 | 100 | 2451 | 158 | 1273 | 588 | 2968 |
-| last720d | 2024-12-14 | 100 | 5234 | 162 | 2147 | 649 | 5135 |
+| 30d | 2026-11-05 | 50 | 179 | 43 | 72 | 79 | 319 |
+| last60d | 2026-10-06 | 84 | 381 | 60 | 173 | 171 | 553 |
+| 90d | 2026-09-06 | 100 | 601 | 84 | 318 | 285 | 829 |
+| last180d | 2026-06-08 | 100 | 1198 | 121 | 714 | 411 | 1609 |
+| 360d | 2025-12-10 | 100 | 2456 | 151 | 1281 | 590 | 3000 |
+| last720d | 2024-12-15 | 100 | 5245 | 156 | 2157 | 651 | 5139 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [langchain_core-1.9.0-py3-none-any.whl](https://github.com/langchain-ai/langchain/releases/download/langchain-core==1.9.0/langchain_core-1.9.0-py3-none-any.whl) | 580.1 KiB | `other` |
-| [langchain_core-1.9.0.tar.gz](https://github.com/langchain-ai/langchain/releases/download/langchain-core==1.9.0/langchain_core-1.9.0.tar.gz) | 1007.3 KiB | `native/unknown` |
+| [langchain_core-1.9.1-py3-none-any.whl](https://github.com/langchain-ai/langchain/releases/download/langchain-core==1.9.1/langchain_core-1.9.1-py3-none-any.whl) | 581.2 KiB | `other` |
+| [langchain_core-1.9.1.tar.gz](https://github.com/langchain-ai/langchain/releases/download/langchain-core==1.9.1/langchain_core-1.9.1.tar.gz) | 1009.9 KiB | `native/unknown` |
 
 ## Improve this data
 
@@ -81,4 +81,4 @@ Install metadata for langchain lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:40:14Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:20:27Z._
