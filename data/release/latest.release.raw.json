@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/langchain-ai/langchain/releases/477317933",
-  "assets_url": "https://api.github.com/repos/langchain-ai/langchain/releases/477317933/assets",
-  "upload_url": "https://uploads.github.com/repos/langchain-ai/langchain/releases/477317933/assets{?name,label}",
-  "html_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4",
-  "id": 477317933,
+  "url": "https://api.github.com/repos/langchain-ai/langchain/releases/482301722",
+  "assets_url": "https://api.github.com/repos/langchain-ai/langchain/releases/482301722/assets",
+  "upload_url": "https://uploads.github.com/repos/langchain-ai/langchain/releases/482301722/assets{?name,label}",
+  "html_url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
+  "id": 482301722,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOIPDwls4cc0st",
-  "tag_name": "langchain-core==1.9.4",
-  "target_commitish": "4ff349f6f030ec4b6aefb0813f65077980d0b283",
-  "name": "langchain-core==1.9.4",
+  "node_id": "RE_kwDOIPDwls4cv1ca",
+  "tag_name": "langchain-core==1.9.5",
+  "target_commitish": "7f785342578c8a3b0353fdf2fa25438c57c8f84c",
+  "name": "langchain-core==1.9.5",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-10T20:50:19Z",
-  "updated_at": "2026-12-10T21:01:42Z",
-  "published_at": "2026-12-10T21:01:39Z",
+  "created_at": "2026-12-14T21:01:13Z",
+  "updated_at": "2026-12-14T21:09:53Z",
+  "published_at": "2026-12-14T21:09:50Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/langchain-ai/langchain/releases/assets/862314322",
-      "id": 862314322,
-      "node_id": "RA_kwDOIPDwls4zZd9S",
-      "name": "langchain_core-1.9.4-py3-none-any.whl",
+      "url": "https://api.github.com/repos/langchain-ai/langchain/releases/assets/881760195",
+      "id": 881760195,
+      "node_id": "RA_kwDOIPDwls40jpfD",
+      "name": "langchain_core-1.9.5-py3-none-any.whl",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,18 +65,18 @@
       },
       "content_type": "raw",
       "state": "uploaded",
-      "size": 597262,
-      "digest": "sha256:15d69607b6f25561d4c2ff3655d7a83e236af228fefc45814f4301f930ab720b",
-      "download_count": 30,
-      "created_at": "2026-12-10T21:01:41Z",
-      "updated_at": "2026-12-10T21:01:42Z",
-      "browser_download_url": "https://github.com/langchain-ai/langchain/releases/download/langchain-core%3D%3D1.9.4/langchain_core-1.9.4-py3-none-any.whl"
+      "size": 597468,
+      "digest": "sha256:4547d020187d68b430185647b6ab07ae9005a422e42e4d7198b50b9e4e33be3f",
+      "download_count": 12,
+      "created_at": "2026-12-14T21:09:52Z",
+      "updated_at": "2026-12-14T21:09:53Z",
+      "browser_download_url": "https://github.com/langchain-ai/langchain/releases/download/langchain-core%3D%3D1.9.5/langchain_core-1.9.5-py3-none-any.whl"
     },
     {
-      "url": "https://api.github.com/repos/langchain-ai/langchain/releases/assets/862314264",
-      "id": 862314264,
-      "node_id": "RA_kwDOIPDwls4zZd8Y",
-      "name": "langchain_core-1.9.4.tar.gz",
+      "url": "https://api.github.com/repos/langchain-ai/langchain/releases/assets/881760130",
+      "id": 881760130,
+      "node_id": "RA_kwDOIPDwls40jpeC",
+      "name": "langchain_core-1.9.5.tar.gz",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -101,15 +101,15 @@
       },
       "content_type": "raw",
       "state": "uploaded",
-      "size": 1039725,
-      "digest": "sha256:024eab72cff607554e5e4ac87d06459c92124c60a17c0f6626a43258f36c3a29",
-      "download_count": 18,
-      "created_at": "2026-12-10T21:01:40Z",
-      "updated_at": "2026-12-10T21:01:41Z",
-      "browser_download_url": "https://github.com/langchain-ai/langchain/releases/download/langchain-core%3D%3D1.9.4/langchain_core-1.9.4.tar.gz"
+      "size": 1040486,
+      "digest": "sha256:85b500f1b685dcd2999b4a34e5764d46f2bcd51c8c1266e1157f61dc8169b7a2",
+      "download_count": 10,
+      "created_at": "2026-12-14T21:09:51Z",
+      "updated_at": "2026-12-14T21:09:52Z",
+      "browser_download_url": "https://github.com/langchain-ai/langchain/releases/download/langchain-core%3D%3D1.9.5/langchain_core-1.9.5.tar.gz"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/langchain-ai/langchain/tarball/langchain-core==1.9.4",
-  "zipball_url": "https://api.github.com/repos/langchain-ai/langchain/zipball/langchain-core==1.9.4",
-  "body": "Changes since langchain-core==1.9.3\n\nrelease(core): 1.9.4 (#42386)\nchore(core): bump LangSmith and LangGraph SDK minimums (#42383)"
+  "tarball_url": "https://api.github.com/repos/langchain-ai/langchain/tarball/langchain-core==1.9.5",
+  "zipball_url": "https://api.github.com/repos/langchain-ai/langchain/zipball/langchain-core==1.9.5",
+  "body": "Changes since langchain-core==1.9.4\n\nrelease(core): 1.9.5 (#42478)\nrevert(core): undo the v3 `stream_events` deprecation on chat models (#42475)\nfeat(core): deprecate v3 `stream_events` on chat models (#42404)\nfix(core): end failed runs with an error event in `astream_events` v2 (#41820)"
 }
