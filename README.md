@@ -14,11 +14,11 @@ x install langchain
 
 ## Code insight
 
-Total: **386,876** lines of code across **2791** files in the top 5 languages.
+Total: **387,331** lines of code across **2791** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 375,893 | 13,675 | 57,906 | 2684 |
+| Python | 376,348 | 13,676 | 57,931 | 2684 |
 | Json | 5,484 | 0 | 0 | 42 |
 | Toml | 2,932 | 49 | 409 | 30 |
 | Makefile | 1,164 | 235 | 391 | 24 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 150,825 · **Forks**: 25,305 · **Open issues**: 10,822 · **Contributors**: 4,010
+- **Stars**: 150,868 · **Forks**: 25,308 · **Open issues**: 10,824 · **Contributors**: 4,009
 
 ## Totals (cumulative)
 
-- **Releases**: 1476 · **Merged PRs**: 18051 · **Open PRs**: 149 · **Closed issues**: 10123 · **Open issues**: 699 · **Commits**: 17413
+- **Releases**: 1476 · **Merged PRs**: 18052 · **Open PRs**: 148 · **Closed issues**: 10126 · **Open issues**: 698 · **Commits**: 17414
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 55 | 190 | 31 | 69 | 101 | 276 |
-| last60d | 2026-10-16 | 84 | 418 | 51 | 155 | 188 | 609 |
-| 90d | 2026-09-16 | 100 | 647 | 73 | 275 | 291 | 839 |
-| last180d | 2026-06-18 | 100 | 1143 | 101 | 705 | 434 | 1469 |
-| 360d | 2025-12-20 | 100 | 2452 | 142 | 1281 | 628 | 3006 |
-| last720d | 2024-12-25 | 100 | 5235 | 149 | 2152 | 697 | 5094 |
+| 30d | 2026-11-16 | 50 | 183 | 29 | 68 | 100 | 277 |
+| last60d | 2026-10-17 | 83 | 417 | 50 | 155 | 184 | 610 |
+| 90d | 2026-09-17 | 100 | 634 | 67 | 278 | 289 | 840 |
+| last180d | 2026-06-19 | 100 | 1094 | 100 | 705 | 431 | 1470 |
+| 360d | 2025-12-21 | 100 | 2452 | 141 | 1282 | 626 | 3007 |
+| last720d | 2024-12-26 | 100 | 5234 | 148 | 2153 | 696 | 5095 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for langchain lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:28:12Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:50:27Z._
