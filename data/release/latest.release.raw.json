@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 597468,
       "digest": "sha256:4547d020187d68b430185647b6ab07ae9005a422e42e4d7198b50b9e4e33be3f",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-12-14T21:09:52Z",
       "updated_at": "2026-12-14T21:09:53Z",
       "browser_download_url": "https://github.com/langchain-ai/langchain/releases/download/langchain-core%3D%3D1.9.5/langchain_core-1.9.5-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1040486,
       "digest": "sha256:85b500f1b685dcd2999b4a34e5764d46f2bcd51c8c1266e1157f61dc8169b7a2",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-12-14T21:09:51Z",
       "updated_at": "2026-12-14T21:09:52Z",
       "browser_download_url": "https://github.com/langchain-ai/langchain/releases/download/langchain-core%3D%3D1.9.5/langchain_core-1.9.5.tar.gz"
