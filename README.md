@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `langchain-openai==1.8.11` (2026-12-17)
+- **Latest**: `langchain-fireworks==1.8.2` (2026-12-18)
 - **Last commit**: 2026-12-18
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 150,926 · **Forks**: 25,324 · **Open issues**: 10,833 · **Contributors**: 4,009
+- **Stars**: 150,933 · **Forks**: 25,329 · **Open issues**: 10,833 · **Contributors**: 4,009
 
 ## Totals (cumulative)
 
-- **Releases**: 1477 · **Merged PRs**: 18062 · **Open PRs**: 144 · **Closed issues**: 10132 · **Open issues**: 701 · **Commits**: 17424
+- **Releases**: 1478 · **Merged PRs**: 18063 · **Open PRs**: 147 · **Closed issues**: 10132 · **Open issues**: 701 · **Commits**: 17425
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 49 | 172 | 24 | 68 | 99 | 294 |
-| last60d | 2026-10-19 | 84 | 425 | 45 | 151 | 184 | 627 |
-| 90d | 2026-09-19 | 100 | 607 | 62 | 270 | 280 | 857 |
-| last180d | 2026-06-21 | 100 | 1097 | 96 | 716 | 432 | 1487 |
-| 360d | 2025-12-23 | 100 | 2453 | 137 | 1290 | 628 | 3024 |
-| last720d | 2024-12-28 | 100 | 5238 | 144 | 2160 | 699 | 5098 |
+| 30d | 2026-11-19 | 42 | 158 | 26 | 68 | 98 | 295 |
+| last60d | 2026-10-20 | 85 | 406 | 47 | 144 | 181 | 628 |
+| 90d | 2026-09-20 | 100 | 606 | 65 | 267 | 279 | 858 |
+| last180d | 2026-06-22 | 100 | 1088 | 99 | 711 | 431 | 1488 |
+| 360d | 2025-12-24 | 100 | 2452 | 140 | 1289 | 626 | 3025 |
+| last720d | 2024-12-29 | 100 | 5234 | 147 | 2159 | 699 | 5098 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for langchain lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:47:20Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:39:31Z._
