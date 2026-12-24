@@ -14,11 +14,11 @@ x install langchain
 
 ## Code insight
 
-Total: **390,133** lines of code across **2791** files in the top 5 languages.
+Total: **390,210** lines of code across **2791** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 379,115 | 13,700 | 58,119 | 2684 |
+| Python | 379,192 | 13,703 | 58,141 | 2684 |
 | Json | 5,484 | 0 | 0 | 42 |
 | Toml | 2,969 | 49 | 411 | 30 |
 | Makefile | 1,162 | 235 | 391 | 24 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `langchain-anthropic==1.9.3` (2026-12-22)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-24
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 151,115 · **Forks**: 25,387 · **Open issues**: 10,856 · **Contributors**: 4,009
+- **Stars**: 151,135 · **Forks**: 25,378 · **Open issues**: 10,864 · **Contributors**: 4,009
 
 ## Totals (cumulative)
 
-- **Releases**: 1484 · **Merged PRs**: 18085 · **Open PRs**: 150 · **Closed issues**: 10145 · **Open issues**: 711 · **Commits**: 17447
+- **Releases**: 1484 · **Merged PRs**: 18087 · **Open PRs**: 154 · **Closed issues**: 10147 · **Open issues**: 717 · **Commits**: 17449
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 42 | 152 | 26 | 73 | 98 | 255 |
-| last60d | 2026-10-24 | 87 | 369 | 48 | 141 | 178 | 577 |
-| 90d | 2026-09-24 | 100 | 591 | 62 | 257 | 267 | 815 |
-| last180d | 2026-06-26 | 100 | 1096 | 102 | 710 | 433 | 1495 |
-| 360d | 2025-12-28 | 100 | 2458 | 143 | 1298 | 635 | 2996 |
-| last720d | 2025-01-02 | 100 | 5244 | 150 | 2169 | 709 | 5120 |
+| 30d | 2026-11-24 | 31 | 148 | 29 | 73 | 102 | 260 |
+| last60d | 2026-10-25 | 87 | 362 | 52 | 140 | 182 | 582 |
+| 90d | 2026-09-25 | 100 | 589 | 66 | 256 | 271 | 820 |
+| last180d | 2026-06-27 | 100 | 1098 | 106 | 711 | 438 | 1500 |
+| 360d | 2025-12-29 | 100 | 2449 | 147 | 1298 | 641 | 3001 |
+| last720d | 2025-01-03 | 100 | 5235 | 154 | 2167 | 715 | 5102 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for langchain lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:26:06Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:35:06Z._
