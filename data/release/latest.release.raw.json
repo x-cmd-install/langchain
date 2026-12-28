@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 598188,
       "digest": "sha256:2f7583f9be523d25d4b84b5eb1d585eb9fab919eb3a11aeabe02e54fb8166823",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-26T22:43:10Z",
       "updated_at": "2026-12-26T22:43:11Z",
       "browser_download_url": "https://github.com/langchain-ai/langchain/releases/download/langchain-core%3D%3D1.9.7/langchain_core-1.9.7-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1100297,
       "digest": "sha256:fec7818d984ea87558e84de69ab39c6417860cd05aac3ec5fa1e546c64898720",
-      "download_count": 6,
+      "download_count": 9,
       "created_at": "2026-12-26T22:43:09Z",
       "updated_at": "2026-12-26T22:43:10Z",
       "browser_download_url": "https://github.com/langchain-ai/langchain/releases/download/langchain-core%3D%3D1.9.7/langchain_core-1.9.7.tar.gz"
@@ -114,13 +114,13 @@
   "body": "Changes since langchain-core==1.9.6\n\nrelease(core): 1.9.7 (#42663)\nfix(core): default to empty properties in `BaseTool.args` (#39916)\nchore(core): add @override annotations (#42582)\nchore(core): bump mypy to 2.5 (#42538)",
   "reactions": {
     "url": "https://api.github.com/repos/langchain-ai/langchain/releases/498937366/reactions",
-    "total_count": 1,
+    "total_count": 2,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
-    "heart": 1,
+    "heart": 2,
     "rocket": 0,
     "eyes": 0
   },
