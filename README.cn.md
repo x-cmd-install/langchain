@@ -14,11 +14,11 @@ x install langchain
 
 ## 代码洞察
 
-合计: **390,459** 行代码（覆盖前 5 种语言、共 **2791** 个文件）。
+合计: **390,515** 行代码（覆盖前 5 种语言、共 **2791** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 379,441 | 13,703 | 58,146 | 2684 |
+| Python | 379,497 | 13,703 | 58,156 | 2684 |
 | Json | 5,484 | 0 | 0 | 42 |
 | Toml | 2,969 | 49 | 411 | 30 |
 | Makefile | 1,162 | 235 | 391 | 24 |
@@ -42,35 +42,35 @@ x install langchain
 
 ## 发布
 
-- **最新版本**: `langchain-core==1.9.7` (2026-12-26)
-- **最近提交**: 2026-12-27
+- **最新版本**: `langchain-core==1.9.8` (2026-12-29)
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 151,272 · **Fork**: 25,405 · **开放 issue**: 10,882 · **贡献者**: 4,008
+- **Star**: 151,320 · **Fork**: 25,411 · **开放 issue**: 10,888 · **贡献者**: 4,009
 
 ## 累计统计
 
-- **发布数**: 1485 · **已合并 PR**: 18093 · **开放 PR**: 154 · **已关闭 issue**: 10152 · **开放 issue**: 730 · **提交数**: 17455
+- **发布数**: 1486 · **已合并 PR**: 18095 · **开放 PR**: 155 · **已关闭 issue**: 10157 · **开放 issue**: 731 · **提交数**: 17457
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 30 | 144 | 28 | 68 | 101 | 217 |
-| last60d | 2026-10-29 | 85 | 344 | 50 | 138 | 182 | 534 |
-| 90d | 2026-09-29 | 100 | 581 | 66 | 239 | 273 | 764 |
-| last180d | 2026-07-01 | 100 | 1082 | 106 | 696 | 449 | 1461 |
-| 360d | 2026-01-02 | 100 | 2421 | 146 | 1296 | 654 | 2971 |
-| last720d | 2025-01-07 | 100 | 5219 | 154 | 2159 | 727 | 5086 |
+| 30d | 2026-11-29 | 31 | 144 | 29 | 69 | 101 | 221 |
+| last60d | 2026-10-30 | 84 | 338 | 51 | 142 | 181 | 538 |
+| 90d | 2026-09-30 | 100 | 580 | 65 | 241 | 268 | 768 |
+| last180d | 2026-07-02 | 100 | 1084 | 106 | 695 | 449 | 1465 |
+| 360d | 2026-01-03 | 100 | 2419 | 147 | 1299 | 655 | 2975 |
+| last720d | 2025-01-08 | 100 | 5211 | 155 | 2156 | 728 | 5078 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [langchain_core-1.9.7-py3-none-any.whl](https://github.com/langchain-ai/langchain/releases/download/langchain-core==1.9.7/langchain_core-1.9.7-py3-none-any.whl) | 584.2 KiB | `other` |
-| [langchain_core-1.9.7.tar.gz](https://github.com/langchain-ai/langchain/releases/download/langchain-core==1.9.7/langchain_core-1.9.7.tar.gz) | 1.0 MiB | `native/unknown` |
+| [langchain_core-1.9.8-py3-none-any.whl](https://github.com/langchain-ai/langchain/releases/download/langchain-core==1.9.8/langchain_core-1.9.8-py3-none-any.whl) | 584.2 KiB | `other` |
+| [langchain_core-1.9.8.tar.gz](https://github.com/langchain-ai/langchain/releases/download/langchain-core==1.9.8/langchain_core-1.9.8.tar.gz) | 1.0 MiB | `native/unknown` |
 
 ## 改进这些数据
 
@@ -81,4 +81,4 @@ langchain 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T07:13:26Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:34:14Z._
