@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 598170,
       "digest": "sha256:3185da87973748b3218a18e6c15333112f21c9d862bb0597c5d9ff6bc8e6997f",
-      "download_count": 8,
+      "download_count": 17,
       "created_at": "2026-12-29T02:04:14Z",
       "updated_at": "2026-12-29T02:04:14Z",
       "browser_download_url": "https://github.com/langchain-ai/langchain/releases/download/langchain-core%3D%3D1.9.8/langchain_core-1.9.8-py3-none-any.whl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1100634,
       "digest": "sha256:2dbc5bd7a895a6d701fe2f8e000dc7c11427d92d33c59df7e1475389ea7a0867",
-      "download_count": 13,
+      "download_count": 20,
       "created_at": "2026-12-29T02:04:12Z",
       "updated_at": "2026-12-29T02:04:13Z",
       "browser_download_url": "https://github.com/langchain-ai/langchain/releases/download/langchain-core%3D%3D1.9.8/langchain_core-1.9.8.tar.gz"
