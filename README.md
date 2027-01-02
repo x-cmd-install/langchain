@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 151,417 · **Forks**: 25,429 · **Open issues**: 10,919 · **Contributors**: 4,009
+- **Stars**: 151,447 · **Forks**: 25,432 · **Open issues**: 10,925 · **Contributors**: 4,009
 
 ## Totals (cumulative)
 
-- **Releases**: 1486 · **Merged PRs**: 18097 · **Open PRs**: 156 · **Closed issues**: 10169 · **Open issues**: 750 · **Commits**: 17459
+- **Releases**: 1486 · **Merged PRs**: 18097 · **Open PRs**: 169 · **Closed issues**: 10173 · **Open issues**: 752 · **Commits**: 17459
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 31 | 126 | 24 | 74 | 109 | 225 |
-| last60d | 2026-11-02 | 84 | 321 | 51 | 140 | 197 | 542 |
-| 90d | 2026-10-03 | 100 | 537 | 63 | 241 | 276 | 772 |
-| last180d | 2026-07-05 | 100 | 1076 | 107 | 694 | 462 | 1469 |
-| 360d | 2026-01-06 | 100 | 2403 | 148 | 1307 | 672 | 2979 |
-| last720d | 2025-01-11 | 100 | 5191 | 156 | 2154 | 747 | 5057 |
+| 30d | 2026-12-03 | 31 | 113 | 36 | 77 | 109 | 225 |
+| last60d | 2026-11-03 | 80 | 315 | 62 | 143 | 198 | 542 |
+| 90d | 2026-10-04 | 100 | 537 | 75 | 245 | 278 | 772 |
+| last180d | 2026-07-06 | 100 | 1073 | 120 | 695 | 464 | 1469 |
+| 360d | 2026-01-07 | 100 | 2390 | 161 | 1310 | 673 | 2979 |
+| last720d | 2025-01-12 | 100 | 5190 | 169 | 2156 | 749 | 5054 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for langchain lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:28:48Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:24:34Z._
